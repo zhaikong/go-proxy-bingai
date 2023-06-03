@@ -1,5 +1,4 @@
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 !.vscode/launch.json
 .idea
@@ -12,3 +11,5 @@
 .DS_Store
 
 release
+config.bat
+node_modules
